@@ -79,10 +79,7 @@ npm install
 ```
 
 ### 3. Configure Environment Variables
-Create a `.env` file in the root directory:
-```
-OPENAI_API_KEY=your_openai_api_key_here
-```
+Create a `.env` file in the root directory
 
 ### 4. Start the Server
 ```bash
@@ -144,10 +141,6 @@ Dependencies: express, mongoose, cors, dotenv, etc.
 (Only include if your project uses auth — else remove)
 
 - Optional user registration for saved herbs or personalized guidance.
-
-Future-ready for:
-- Email/password login
-- Google login (via Supabase/Firebase)
 
 ## Chatbot Integration
 (If implemented or planned)
